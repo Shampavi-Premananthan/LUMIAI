@@ -1,0 +1,8 @@
+fastapi==0.103.2
+uvicorn==0.23.2
+python-multipart==0.0.6
+pillow==10.0.1
+timm==0.9.7
+einops==0.6.1
+scikit-image
+pyiqa
